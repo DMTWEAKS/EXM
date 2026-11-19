@@ -1,3 +1,4 @@
-Version 1.281
-- Fixed stuck on disable defender script, you dont need to update if you have no issues with current build
+Version 1.9
+- Added 2H61 support
+- Added TraySense to taskbar 
 
