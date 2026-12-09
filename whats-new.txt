@@ -1,4 +1,4 @@
-Version 1.9
-- Added 2H61 support
-- Added TraySense to taskbar 
-
+Version 1.3
+- Fixed AutoUpdater Bug
+- Reworked all EXM apps for lower usage (c++)
+- added more tweaks
